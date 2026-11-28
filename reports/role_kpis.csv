@@ -1,0 +1,10 @@
+JobRole,EngagementIndex,BurnoutRiskScore,WorkLifeBalanceIndex,SatisfactionConsistencyScore,WorkloadStressIndicator
+Healthcare Representative,58.21,29.39,56.74,45.9,36.01
+Human Resources,56.89,22.12,64.1,47.73,33.33
+Laboratory Technician,56.6,27.03,57.27,46.0,33.59
+Manager,58.82,27.45,59.15,45.61,32.03
+Manufacturing Director,58.39,27.59,58.85,45.35,35.52
+Research Director,55.52,26.25,62.08,44.5,33.96
+Research Scientist,58.36,34.08,55.94,44.45,36.19
+Sales Executive,57.03,27.91,60.12,43.99,35.02
+Sales Representative,56.02,24.7,63.05,48.25,36.35
