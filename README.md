@@ -287,3 +287,10 @@ The developed dashboard provides an accessible interface for exploring analytica
 **Case Study:** Palo Alto Networks
 
 **Status:** Successfully Developed
+## Live Project Links
+
+**GitHub Repository:**  
+https://github.com/bhavanamallemputi-jpg/Employee-Engagement-Analysis
+
+**Live Streamlit Dashboard:**  
+https://employee-insights-2026.streamlit.app/
